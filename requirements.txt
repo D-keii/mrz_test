@@ -1,0 +1,5 @@
+readmrz
+easyocr
+opencv-python
+pytesseract
+pillow
